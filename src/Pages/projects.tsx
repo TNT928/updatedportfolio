@@ -7,6 +7,13 @@ const bunny = 'https://vanderloonmedia.b-cdn.net/';
 
 const projects = [
   {
+    name: '1005 Ingraham Avenue Walkthrough',
+    category: 'Real Estate',
+    description: 'A real estate walkthrough showcasing the property at 1005 Ingraham Avenue.',
+    file: '1005%20Ingram%20AVE%20Walkthrough%20v3.mp4',
+    poster: 'Thumbnails/Ingramham%20Ave.png',
+  },
+  {
     name: 'Reflections Park Flooding',
     category: 'Drone & Aerial',
     description: 'Drone footage showing floodwater around the playground and across Reflections Park in Davie, Florida, after heavy rain.',
