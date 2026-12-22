@@ -48,7 +48,11 @@ const Home = () => {
           <h1 id="home-heading" className={styles.header}>
             <span>VanderLoon</span> Media
           </h1>
-          <p className={styles.subheader}>Films | Photography</p>
+          <p className={styles.subheader}>
+            <span>Films</span>{" "}
+            <span className={styles.subheaderStar} aria-hidden="true">✦</span>{" "}
+            <span>Photography</span>
+          </p>
           <p className={styles.heroText}>
             Photography and video that bring your business, your people, and your story into focus.
           </p>
