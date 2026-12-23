@@ -11,7 +11,7 @@ const About = () => {
           <div className={styles.containerImage}>
             {/* Swapped backslash to forward slash for clean web routing */}
             <img
-              src="/Images/Photography/profile-headshot.jpg"
+              src="/Images/Photography/profile-portrait-camera.jpg"
               alt="Michael VanderLoon, owner of VanderLoon Media"
               className={styles.profileImage}
             />
