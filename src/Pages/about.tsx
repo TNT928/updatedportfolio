@@ -26,28 +26,15 @@ const About = () => {
           <div className={styles.accentLine} />
 
           <p className={styles.bioText}>
-            VanderLoon Media is a South Florida creative production studio focused on professional video production,
-            photography, editing, and motion graphics. I help businesses, brands, and creators turn ideas into
-            polished visual content that captures attention and tells a clear story.
+            Hi, I’m Michael VanderLoon, the owner of VanderLoon Media in Davie, Florida. I&apos;ve always had a love for movies, and in 2023 I started my own YouTube channel. That&apos;s where I really got into filming and editing and discovered how much I enjoyed the production side of things. Eventually, I decided to turn that passion into a business.
           </p>
 
           <p className={styles.bioText}>
-            My name is Michael VanderLoon. For the past several years, I have created and produced video content for
-            my own entertainment channel, building a strong foundation in storytelling, pacing, audience engagement,
-            and on-camera communication. That hands-on experience taught me how to shape a strong idea into content
-            people want to watch.
+            Today, I work with businesses, real estate agents and individuals throughout South Florida, offering both videography and photography. I&apos;ve had the opportunity to work on everything from real estate walkthroughs to interviews, events and promotional videos.
           </p>
 
           <p className={styles.bioText}>
-            Today, I bring that same creative focus to client projects—whether that means showcasing a restaurant,
-            filming an event, highlighting a property, capturing an automotive feature, or creating social media
-            content for a growing business. Every project is approached with care, from planning and filming through
-            editing, color, sound, and final delivery.
-          </p>
-
-          <p className={styles.bioText}>
-            VanderLoon Media combines creative storytelling with reliable technical execution to create visuals that
-            feel professional, purposeful, and true to your brand.
+            One of my favorite things about doing this is that every project is a little different. I enjoy getting to know the people I&apos;m working with, hearing their ideas and figuring out how to bring those ideas to life on camera.
           </p>
 
           <div className={styles.contactBox}>
